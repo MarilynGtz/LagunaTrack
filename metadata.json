@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Desk Racer",
+  "description": "Miniature desk coaster time-trial racing game in Three.js\nmake the map to be the Laguna Sece Racetrack in Monterey County, CA",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
